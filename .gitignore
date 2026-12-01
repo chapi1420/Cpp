@@ -1,2 +1,5 @@
 .vscode/
 5.pdf
+*.exe
+*.o
+build/
